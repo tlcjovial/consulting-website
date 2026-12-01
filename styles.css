@@ -1,0 +1,133 @@
+:root {
+  --navy: #1f2d44;
+  --navy-deep: #1b2940;
+  --warm-grey: #f5f3f0;
+  --warm-grey-dark: #e6e2dc;
+  --muted: #4a5468;
+  --accent: #9a5b1f;
+}
+
+*, *::before, *::after { box-sizing: border-box; }
+
+body {
+  margin: 0;
+  font-family: 'Public Sans', system-ui, sans-serif;
+  color: var(--navy);
+  background: var(--warm-grey);
+  line-height: 1.6;
+}
+
+h1, h2, h3, p, figure, blockquote { margin: 0; }
+h1, h2, h3 { font-weight: 600; }
+
+a { color: var(--navy); }
+a:hover { color: #0f1829; }
+a:focus-visible { outline: 3px solid var(--accent); outline-offset: 3px; }
+
+.wrap { max-width: 1120px; margin: 0 auto; padding-left: 32px; padding-right: 32px; }
+
+.site-header { padding-top: 32px; font-size: 18px; font-weight: 600; }
+
+.hero {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 32px;
+  padding-top: 128px;
+  padding-bottom: 160px;
+}
+.hero h1 {
+  max-width: 760px;
+  font-size: clamp(40px, 6vw, 68px);
+  line-height: 1.1;
+  letter-spacing: -0.02em;
+  text-wrap: balance;
+}
+.hero p { max-width: 560px; font-size: 20px; color: var(--muted); }
+
+.button {
+  display: inline-block;
+  margin-top: 8px;
+  padding: 16px 32px;
+  border-radius: 4px;
+  background: var(--accent);
+  color: #fff;
+  font-size: 17px;
+  font-weight: 600;
+  text-decoration: none;
+}
+.button:hover { color: #fff; filter: brightness(0.9); }
+
+.services { background: #fff; }
+.services-inner {
+  display: flex;
+  flex-direction: column;
+  gap: 64px;
+  padding-top: 128px;
+  padding-bottom: 128px;
+}
+.services h2 { font-size: 36px; line-height: 1.2; letter-spacing: -0.01em; }
+.cards {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 300px), 1fr));
+  gap: 32px;
+}
+.card {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+  padding: 40px 32px;
+  background: var(--warm-grey);
+  border: 1px solid #e2ded7;
+  border-radius: 6px;
+}
+.card h3 { font-size: 22px; line-height: 1.3; }
+.card p { color: var(--muted); }
+
+.testimonial { background: var(--warm-grey-dark); }
+.testimonial figure {
+  display: flex;
+  flex-direction: column;
+  gap: 32px;
+  max-width: 880px;
+  margin: 0 auto;
+  padding: 128px 32px;
+  text-align: center;
+}
+.testimonial blockquote {
+  font-size: clamp(24px, 3vw, 32px);
+  line-height: 1.45;
+  text-wrap: balance;
+}
+.testimonial figcaption { font-size: 16px; color: #3f485a; }
+
+.site-footer { background: var(--navy-deep); color: #fff; }
+.footer-inner {
+  display: flex;
+  flex-direction: column;
+  gap: 64px;
+  padding-top: 96px;
+  padding-bottom: 48px;
+}
+.footer-columns {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  gap: 48px;
+}
+.footer-intro { display: flex; flex-direction: column; gap: 12px; max-width: 440px; }
+.footer-intro h2 { font-size: 30px; line-height: 1.25; }
+.footer-intro p { color: #c9d0dc; }
+.site-footer address {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  font-style: normal;
+  font-size: 18px;
+}
+.legal {
+  border-top: 1px solid #3a4863;
+  padding-top: 24px;
+  font-size: 14px;
+  color: #b4bdcc;
+}
